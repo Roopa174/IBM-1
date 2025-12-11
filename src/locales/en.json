@@ -1,0 +1,491 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "learn": "Learn",
+    "support": "Support",
+    "login": "Login",
+    "signup": "Sign Up",
+    "language": "Language"
+  },
+
+  "home": {
+    "badge": "StockPro · Multi-language trading workspace",
+    "heroTitle": "A trading platform that speaks your language.",
+    "heroSubtitle": "StockPro gives you a clean, fast and modern trading workspace with watchlists, charts, alerts and portfolio tools — in English, Tamil and Hindi.",
+
+    "ctaStart": "Get started for free",
+    "ctaSignup": "Get started for free",
+    "ctaPricing": "View pricing",
+
+    "riskNote": "No lock-in. Upgrade only when you need more tools. Trading involves risk — always use your own judgment.",
+    "disclaimer": "No lock-in. Upgrade only when you need more tools. Trading involves risk — always use your own judgment.",
+
+    "aboutTitle": "About StockPro",
+    "aboutText": "StockPro is a modern trading platform built to give you clarity in every market condition. With a streamlined interface, you can track live prices, monitor market trends, create personalized watchlists, and analyze charts without unnecessary clutter.",
+
+    "marketSnapshot": "Market snapshot",
+    "marketDesc": "Quickly see what the market is doing with a simple watchlist and a clean candlestick-style view.",
+    "marketTitle": "Market snapshot",
+    "marketBody": "Quickly see what the market is doing with a simple watchlist and a clean candlestick-style view.",
+
+    "statsLanguages": "Languages",
+    "statsLayout": "Focused layout",
+    "statsPlans": "Flexible plans",
+
+    "stats": {
+      "languages": {
+        "label": "Languages",
+        "value": "3",
+        "desc": "English · Tamil · Hindi"
+      },
+      "layout": {
+        "label": "Focused layout",
+        "value": "Minimal",
+        "desc": "Designed to reduce noise and keep you on the charts."
+      },
+      "plans": {
+        "label": "Flexible plans",
+        "value": "Free · Pro · Elite",
+        "desc": "Start free and upgrade only when you need more."
+      }
+    },
+
+    "finalCTA": "Create your account, set your language, and start building your workspace.",
+    "finalCTA_button1": "Open free account",
+    "finalCTA_button2": "Explore Learn section",
+
+    "finalBadge": "Start today",
+    "finalTitle": "Create your account, set your language, and start building your workspace.",
+    "finalBody": "Your workspace becomes truly yours once you start building it with your watchlists, charts and alerts.",
+    "finalCtaSignup": "Open free account",
+    "finalCtaLearn": "Explore Learn section",
+
+    "workspaceTitle": "Workspace",
+    "live": "Live",
+    "demoSymbol": "Symbol",
+    "sessionChange": "Session change",
+
+    "watchlistPreview": "Preview watchlist",
+    "watchlistLabels": "Name · Change",
+    "watchlistTitle": "Watchlist",
+    "selectedLabel": "Selected",
+    "mockDataNote": "This is mock data for demo purposes.",
+
+    "whyTitle": "Why StockPro?",
+    "whyBody": "A clean, fast and modern workspace designed for all trading styles — from beginners to active intraday traders.",
+
+    "feature": {
+      "clean": {
+        "title": "Clean workspace",
+        "point1": "Distraction-free layout focused on charts and key data.",
+        "point2": "Simple navigation so you can move quickly between watchlists and positions.",
+        "point3": "Dark, minimal interface that is easy on the eyes."
+      },
+      "multiLang": {
+        "title": "Multi-language support",
+        "point1": "Switch between English, Tamil and Hindi instantly.",
+        "point2": "Use the interface in the language you are most comfortable with.",
+        "point3": "Language toggle is always available without reloading the page."
+      },
+      "learning": {
+        "title": "Built for learning",
+        "point1": "Clear labels and simple wording for key tools.",
+        "point2": "Learn section to guide you from basics to more advanced topics.",
+        "point3": "Ideal for new traders who want to grow step by step."
+      }
+    },
+
+    "testimonialsTitle": "What people say",
+    "testimonialsBody": "Some simple feedback from traders who like using a clean, multi-language trading workspace.",
+
+    "testimonial": {
+      "arun": {
+        "name": "Arun",
+        "text": "Very clean and easy to use. Helps me track my positions quickly without too many screens."
+      },
+      "meena": {
+        "name": "Meena",
+        "text": "I really like that I can use the platform in Tamil. It makes everything feel more comfortable."
+      },
+      "rahul": {
+        "name": "Rahul",
+        "text": "Simple enough for beginners, but still useful when you start trading more actively."
+      }
+    },
+
+    "languageLabel": "Language"
+  },
+
+  "features": {
+    "title": "Features",
+    "subtitle": "StockPro gives you all the tools you need in one clean dashboard — live prices, watchlists, portfolio tracking, charts and alerts.",
+
+    "core": {
+      "marketOverview": "Market Overview Dashboard",
+      "marketOverview_desc": "See indices, sector moves, gainers/losers and heatmaps.",
+      "marketDepth": "Live Market Depth",
+      "marketDepth_desc": "View bid–ask levels in real time.",
+      "globalTracking": "Global Markets Tracking",
+      "globalTracking_desc": "Follow major global indices.",
+      "foOverview": "F&O Overview",
+      "foOverview_desc": "Track OI, option chains and metrics.",
+      "advancedCharting": "Advanced Charting",
+      "advancedCharting_desc": "Use timeframes, tools and indicators.",
+      "alerts": "Smart Alerts",
+      "alerts_desc": "Get alerts for levels, volume or indicators.",
+      "basket": "Basket Orders",
+      "basket_desc": "Execute multiple orders together.",
+      "strategyBuilder": "Strategy Builder",
+      "strategyBuilder_desc": "Create strategies without code.",
+      "portfolioHealth": "Portfolio Health Score",
+      "portfolioHealth_desc": "Simple risk score.",
+      "paperTrading": "Paper Trading",
+      "paperTrading_desc": "Practice with virtual money.",
+      "patternRecognition": "Pattern Recognition",
+      "patternRecognition_desc": "Detect patterns automatically.",
+      "multiLanguage": "Multi-language Interface",
+      "multiLanguage_desc": "Use English, Tamil or Hindi."
+    },
+
+    "workspace": {
+      "title": "Trading workspace",
+      "desc": "Build your own trading screen with advanced charts, watchlists and order panels arranged the way you like.",
+      "point1": "Multiple layouts for different trading styles.",
+      "point2": "Quick access to watchlists, orders and positions.",
+      "point3": "Dark, minimal design to reduce eye strain.",
+      "preview": "Workspace preview",
+      "chartLabel": "Charts",
+      "chartLayout": "Layout 1",
+      "chartDesc": "Multi-timeframe view",
+      "watchlistLabel": "Watchlist",
+      "watchlistCustom": "Custom",
+      "watchlistDesc": "Tags & filters",
+      "ordersLabel": "Orders",
+      "ordersFast": "Fast panel",
+      "ordersDesc": "One-click actions"
+    },
+
+    "ai": {
+      "title": "AI & insights",
+      "point1": "Highlights potential setups based on price and volume.",
+      "point2": "Detects unusual market moves automatically.",
+      "point3": "Provides simple context with data."
+    },
+
+    "newTraders": {
+      "title": "For new traders",
+      "point1": "Paper trading mode for practice.",
+      "point2": "Guided labels on key tools.",
+      "point3": "Simple explanations without heavy jargon."
+    },
+
+    "platform": {
+      "title": "Platform experience",
+      "point1": "Multi-language interface.",
+      "point2": "Sync across devices.",
+      "point3": "Fast, minimal UI built around charts."
+    }
+  },
+
+  "pricing": {
+    "hero": {
+      "title": "Pricing",
+      "description": "Start with the basics and upgrade only when you need more. StockPro’s plans are simple and transparent, with no hidden charges or lock-in. Choose the level that matches how seriously you trade."
+    },
+    "plans": {
+      "free": {
+        "name": "Free",
+        "price": "$0",
+        "tag": "Forever",
+        "bestFor": "New traders who are just starting and want to explore the platform with no risk.",
+        "features": [
+          "Real-time prices for a limited set of instruments",
+          "Basic watchlist and portfolio tracking",
+          "Single custom watchlist",
+          "Access to Learn section (beginner content)",
+          "Community / basic email support"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "price": "$15",
+        "tag": "/month",
+        "bestFor": "Active traders who need advanced charts, alerts and smarter insights every day.",
+        "features": [
+          "Everything in Free",
+          "Full market coverage and advanced charting tools",
+          "Unlimited watchlists and saved layouts",
+          "Custom price, indicator and news alerts",
+          "Access to intermediate & strategy content",
+          "Priority email support and in-app chat"
+        ]
+      },
+      "elite": {
+        "name": "Elite",
+        "price": "$39",
+        "tag": "/month",
+        "bestFor": "Full-time traders and small desks who need maximum control, data and support.",
+        "features": [
+          "Everything in Pro",
+          "Extended historical data and backtest tools",
+          "Early access to beta features and tools",
+          "Dedicated account manager (where available)",
+          "Periodic 1:1 review calls (on request)",
+          "Fast-track support with higher priority"
+        ]
+      }
+    },
+    "buttons": {
+      "choose": "Choose"
+    },
+    "comparison": {
+      "title": "Compare plans",
+      "feature": "Feature",
+      "free": "Free",
+      "pro": "Pro",
+      "elite": "Elite",
+      "note": "Taxes and regulatory charges may apply as per your broker and local rules. Trading always involves risk. Please use your own judgment before making any decisions."
+    },
+    "comparisonRows": [
+      {
+        "feature": "Real-time quotes",
+        "free": "Core symbols",
+        "pro": "Full market",
+        "elite": "Full market"
+      },
+      {
+        "feature": "Advanced charting",
+        "free": "Basic",
+        "pro": "Full",
+        "elite": "Full + extras"
+      },
+      {
+        "feature": "Watchlists",
+        "free": "1 list",
+        "pro": "Unlimited",
+        "elite": "Unlimited"
+      },
+      {
+        "feature": "Alerts",
+        "free": "Basic price alerts",
+        "pro": "Price + indicator + news",
+        "elite": "Full + higher limits"
+      },
+      {
+        "feature": "Learn content",
+        "free": "Beginner",
+        "pro": "Beginner + Intermediate",
+        "elite": "All levels + extras"
+      },
+      {
+        "feature": "Support priority",
+        "free": "Standard",
+        "pro": "Priority",
+        "elite": "Highest"
+      }
+    ],
+    "planHints": {
+      "title": "Which plan should I pick?",
+      "free": {
+        "title": "Free",
+        "text": "Use this if you are learning, testing the platform or placing only a few simple trades occasionally."
+      },
+      "pro": {
+        "title": "Pro",
+        "text": "Use this if you trade regularly, rely on charts and alerts, and want a stronger toolkit without overcomplicating things."
+      },
+      "elite": {
+        "title": "Elite",
+        "text": "Use this if trading is your primary work, you manage larger capital or multiple strategies, and need higher limits and extra support."
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions"
+    },
+    "faqs": [
+      {
+        "q": "Can I upgrade or downgrade later?",
+        "a": "Yes. You can change plans at any time. Changes usually apply from your next billing cycle."
+      },
+      {
+        "q": "Is there any contract or lock-in period?",
+        "a": "No. Plans are billed monthly. You can cancel before the next renewal if you do not want to continue."
+      },
+      {
+        "q": "Do you offer a free trial of Pro or Elite?",
+        "a": "You can start on the Free plan to explore the platform. Trials or promotions for Pro/Elite may be offered from time to time."
+      },
+      {
+        "q": "Will changing plans affect my existing trading account?",
+        "a": "No. Your broker account and holdings stay the same. The plan only controls what tools and limits you have inside StockPro."
+      }
+    ]
+  },
+
+  "learn": {
+    "hero": {
+      "title": "Learn",
+      "description": "The Learn section is designed to give you a clear path from beginner to confident trader. Everything is broken into small, practical steps so you can understand, try it, and then move to the next level."
+    },
+    "path": {
+      "title": "Learning path",
+      "subtitle": "Move at your own pace through a structured track. You always know what you’ve completed and what comes next.",
+      "stages": [
+        {
+          "level": "Beginner",
+          "title": "Start with the basics",
+          "points": [
+            "Understand how the platform layout works.",
+            "Learn basic terms like orders, positions and P&L.",
+            "See simple examples of how a trade flows end to end."
+          ]
+        },
+        {
+          "level": "Intermediate",
+          "title": "Build your skills",
+          "points": [
+            "Learn how to read charts and common indicators.",
+            "Explore different types of orders and risk controls.",
+            "Understand how to track your performance over time."
+          ]
+        },
+        {
+          "level": "Advanced",
+          "title": "Refine your edge",
+          "points": [
+            "Combine multiple signals into simple strategies.",
+            "Review detailed performance stats and logs.",
+            "Learn how to adjust size and risk as you grow."
+          ]
+        }
+      ]
+    },
+    "content": {
+      "title": "Types of content",
+      "subtitle": "Different people learn in different ways. Combine written guides, visuals and simple checklists to support every style.",
+      "items": [
+        {
+          "title": "Short guides",
+          "desc": "Step-by-step articles that cover one topic at a time, written in simple language."
+        },
+        {
+          "title": "Visual explanations",
+          "desc": "Screenshots and small diagrams that show where to click and what to look for."
+        },
+        {
+          "title": "Checklists",
+          "desc": "Quick lists you can follow before entering or exiting a trade so you don’t forget key points."
+        }
+      ]
+    },
+    "extras": {
+      "title": "Extra learning helpers",
+      "subtitle": "Make learning practical by connecting content with the tools inside the platform.",
+      "items": [
+        {
+          "title": "Practice with paper trading",
+          "desc": "Link the Learn content directly with a demo environment so you can apply each concept without risk."
+        },
+        {
+          "title": "Progress tracking",
+          "desc": "Mark lessons as done, see what’s next and slowly move from beginner topics to advanced ones."
+        },
+        {
+          "title": "Multi-language content",
+          "desc": "Offer key learning modules in English, Tamil and Hindi so users can learn in the language they prefer."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Learn, then apply",
+      "text": "Use the Learn section together with your watchlists, paper trading and portfolio. Start small, build habits and grow your skills over time instead of rushing."
+    }
+  },
+
+  "support": {
+    "hero": {
+      "title": "Support",
+      "description": "If you get stuck, StockPro Support is here to help. Search the Help Center, raise a ticket or talk to us directly, so you can get back to focusing on your trades as quickly as possible."
+    },
+    "channelsTitle": "Support channels",
+    "channelsSubtitle": "Choose the option that best matches what you need help with.",
+    "channels": [
+      {
+        "title": "Help Center",
+        "desc": "Browse articles, how-to guides and answers to common questions any time.",
+        "cta": "Open Help Center"
+      },
+      {
+        "title": "Email support",
+        "desc": "Send us a detailed message with screenshots if needed. Ideal for non-urgent issues.",
+        "cta": "Send email"
+      },
+      {
+        "title": "In-app chat",
+        "desc": "Chat with the support team from inside the platform during working hours.",
+        "cta": "Start chat"
+      }
+    ],
+    "ticket": {
+      "title": "Submit a ticket",
+      "description": "Share enough detail so the team can understand and reproduce the issue quickly. Screenshots and exact error messages are very helpful.",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "categoryLabel": "Category",
+      "categories": {
+        "account": "Account & login",
+        "data": "Data / charts",
+        "orders": "Orders & positions",
+        "payments": "Payments & billing",
+        "bug": "Bug / error",
+        "feedback": "Feedback / suggestion"
+      },
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe what happened, what you expected, and any steps to reproduce.",
+      "submitCta": "Submit ticket"
+    },
+    "sla": {
+      "title": "Response times (target)",
+      "description": "These are target response windows. Actual times may vary slightly depending on volume, but urgent issues are always prioritised.",
+      "rows": [
+        {
+          "type": "General questions",
+          "target": "Within 24 hours",
+          "note": "Basic how-to queries, feature information and billing questions."
+        },
+        {
+          "type": "Non-urgent issues",
+          "target": "Within 1 business day",
+          "note": "Minor bugs, visual issues or anything that does not block trading."
+        },
+        {
+          "type": "Urgent issues",
+          "target": "As fast as possible",
+          "note": "Account access problems or anything that might impact placing or managing trades."
+        }
+      ]
+    },
+    "languages": {
+      "title": "Languages & timings",
+      "description": "Support is available during standard market days. Exact timings depend on the region you are in.",
+      "label": "Languages: ",
+      "hoursLabel": "Typical support hours: ",
+      "hoursText": "Market days, roughly from market open to shortly after market close, with limited coverage outside those times.",
+      "list": [
+        "English",
+        "Tamil",
+        "Hindi"
+      ]
+    },
+    "status": {
+      "title": "Platform status & updates",
+      "description": "When there are known issues or maintenance windows, they will be listed on the status page. Checking there first can save you time if something is already being worked on.",
+      "chips": {
+        "platform": "Platform: Operational",
+        "data": "Data feeds: Normal",
+        "orders": "Orders: Normal"
+      }
+    }
+  }
+}
